@@ -36,6 +36,10 @@ Add new files to the index if necessary::
 
     $ git add new_file.py
 
+If you want to add only specific changes from a file use the `patch` flag which will let you choose chunks of patches interactively::
+
+    $ git add -p file.py
+
 Check total changes::
 
     $ git diff
