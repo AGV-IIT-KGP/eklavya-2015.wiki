@@ -323,7 +323,7 @@ So the result will be like that (automatic merging `c`)::
 
 
 Changing of commit messages
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------
 
 The only time when it is recommended to rebase instead of merge is when you
 need to edit your commit messages, or remove unnecessary commits.
