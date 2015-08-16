@@ -137,9 +137,6 @@ Some things to note about this commit message:
   that add new features.  This particular example is about improving the speed
   of something, so the example is a benchmark result.
 
-Note that you may feel free to use Unicode characters in commit messages, such
-as output from the SymPy Unicode pretty printer.
-
 Try to avoid short commit messages, like "Fix", and commit messages that give
 no context, like "Found the bug".  When in doubt, a longer commit message is
 probably better than a short one.
@@ -151,10 +148,10 @@ Be sure that you are in your own branch, and run::
 
     $ git push github 1234_sequences
 
-This will send your local changes to your fork of the SymPy repository.
+This will send your local changes to your fork of the eklavya-2015 repository.
 Then navigate to your repository with the changes you want someone else to pull:
 
-    https://github.com/mynick/sympy
+    https://github.com/mynick/eklavya-2015
 
 Select branch, and press the `Pull Request` button.
 
@@ -427,3 +424,5 @@ the git branch of the pull request)::
 After obtaining the commits, test them.
 
 If there are any problems, notify the author in the pull request by commenting.
+
+* Forked from Sympy's development workflow wiki
