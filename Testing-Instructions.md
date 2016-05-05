@@ -16,4 +16,7 @@ type `sudo su` in each of them.
 * `roslaunch lane_navigator module.launch`
 * `roslaunch tp_rrt_planner module.launch`
 
+In case of waypoint navigator, instead of the three commands from logitech_camera to lane_navigator, use
+`roslaunch waypoint_selector module.launch`
+
 Note: The above instructions are for running the lane navigator. Use `TAB` as much as possible.
